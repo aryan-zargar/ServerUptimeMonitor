@@ -1,2 +1,50 @@
-192.168.100.110,common
-192.168.100.5,---
+8.8.8.8,Google DNS Primary
+8.8.4.4,Google DNS Secondary
+1.1.1.1,Cloudflare DNS Primary
+1.0.0.1,Cloudflare DNS Secondary
+9.9.9.9,Quad9 DNS
+149.112.112.112,Quad9 DNS Secondary
+208.67.222.222,OpenDNS Primary
+208.67.220.220,OpenDNS Secondary
+64.6.64.6,Verisign DNS Primary
+64.6.65.6,Verisign DNS Secondary
+185.228.168.9,CleanBrowsing DNS
+185.228.169.9,CleanBrowsing Secondary
+76.76.19.19,Alternate DNS Primary
+76.223.122.150,Alternate DNS Secondary
+94.140.14.14,AdGuard DNS Primary
+94.140.15.15,AdGuard DNS Secondary
+195.46.39.39,SafeDNS Primary
+195.46.39.40,SafeDNS Secondary
+216.146.35.35,DynDNS Primary
+216.146.36.36,DynDNS Secondary
+13.32.0.1,Amazon CloudFront
+104.17.0.1,Cloudflare CDN
+151.101.0.1,Fastly CDN
+23.185.0.1,Netlify
+76.76.21.21,Vercel DNS
+142.250.80.46,Google.com
+31.13.64.35,Facebook.com
+13.107.42.14,Microsoft.com
+104.244.42.65,Twitter / X
+13.224.0.1,AWS CloudFront
+54.239.28.85,Amazon.com
+157.240.0.35,Meta Primary
+31.13.71.36,Instagram
+199.16.156.6,Twitter Media
+23.227.38.65,Shopify
+185.60.216.35,Facebook CDN
+172.217.16.46,Google Services
+216.58.194.46,Google APIs
+204.79.197.200,Bing
+13.77.161.179,Azure
+52.96.0.1,Microsoft 365
+17.253.144.10,Apple.com
+17.178.96.59,iCloud
+185.199.108.153,GitHub Pages
+140.82.112.4,GitHub.com
+151.101.193.140,Reddit
+104.16.0.1,Cloudflare Workers
+23.235.32.1,Vimeo
+198.41.128.1,ICANN
+192.0.2.1,TEST — RFC 5737 (always offline) [For Test offline]
